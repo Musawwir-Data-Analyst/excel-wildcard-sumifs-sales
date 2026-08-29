@@ -1,33 +1,70 @@
-Sales Data Aggregation using SUMIFS & Wildcards in Excel
-Overview
-This project demonstrates how to use advanced Microsoft Excel formulas to aggregate dynamic sales data. By combining the SUMIFS function with wildcard characters (*), this model allows analysts to query, filter, and sum transaction totals based on partial text matches across complex product catalogs.
+# Sales Data Aggregation Using SUMIFS & Wildcards in Excel
 
-Business Problem
-In retail and corporate sales reporting, product descriptions and stock-keeping units (SKUs) often vary across data sources or contain nested sub-categories. Standard exact-match lookup functions fail when trying to summarize data across dynamic product variations.
+## 📊 Project Overview
 
-This template solves that issue by enabling automated summary reporting without needing to manually re-categorize or clean raw source data.
+This project demonstrates how **Microsoft Excel's SUMIFS function and wildcard matching** can be used to dynamically aggregate sales data.
 
-Key Features & Formula Logic
-Dynamic Partial Matching: Uses * wildcards to group items containing specific keywords regardless of prefix or suffix.
+## 🎯 Business Problem
 
-Multi-Criteria Summary: Leverages SUMIFS to handle multiple criteria across regions, dates, and product segments.
+Sales data can contain detailed or inconsistent product descriptions, making exact-match analysis difficult.
 
-Automated Dashboard: Reduces manual data entry and minimizes reporting errors.
+This project provides a flexible approach to **group and aggregate related products without manually re-categorizing the source data**, enabling faster and more efficient sales reporting.
 
-Core Formula Example
-Excel
+## 🛠️ Tools & Techniques
+
+* **Microsoft Excel**
+* `SUMIFS`
+* Wildcard matching (`*`)
+* Multi-criteria analysis
+* Dynamic sales aggregation
+  
+## 🔑 Key Features
+
+### Dynamic Partial Matching
+
+Uses the `*` wildcard to identify products containing a specific keyword, regardless of additional text before or after the keyword.
+
+### Multi-Criteria Aggregation
+
+Uses `SUMIFS` to calculate sales totals based on multiple criteria such as product, region, date, or segment.
+
+### Automated Reporting
+
+Summary results update automatically when search criteria are changed, reducing manual effort and reporting errors.
+
+## 🧮 Core Formula
+
+```excel
 =SUMIFS(Sales_Amount_Range, Product_Name_Range, "*" & Target_Keyword & "*")
-Repository Structure
-Plaintext
-├── sales_data_analysis.xlsx    # Main Excel workbook containing raw data and dynamic dashboard
-├── screenshots/                 # Folder containing visual previews of the dashboard/formulas
-└── README.md                    # Project documentation
-How to Use
-Clone or download this repository.
+```
 
-Open sales_data_analysis.xlsx in Microsoft Excel 2019 or newer.
+The `*` wildcard allows Excel to match the target keyword anywhere within the product description.
 
-Modify the search key criteria in the summary table to see dynamic sales aggregation update automatically.
+## 📂 Project Files
 
-Author
-Musawwir — Data Analyst
+* 📊 **[View / Download Excel Workbook](https://github.com/Musawwir-Data-Analyst/excel-wildcard-sumifs-sales/blob/main/USING%20WILDCARD%20%26%20SUMIFS%20TO%20CALCULATE%20SALES.xlsx)**
+* 🖼️ **[View PNG Screenshots](https://github.com/Musawwir-Data-Analyst/excel-wildcard-sumifs-sales/blob/main/USING%20WILDCARD%20%26%20SUMIFS%20TO%20CALCULATE%20SALES.png)**
+
+## 📁 Repository Structure
+
+```text
+├── sales_data_analysis.xlsx
+├── formula.png
+│   └── analysis.png
+└── README.md
+```
+
+## 💡 Skills Demonstrated
+
+* Excel data analysis
+* Advanced Excel formulas
+* SUMIFS & wildcard functions
+* Data aggregation
+* Dynamic reporting
+* Data visualization
+* Business problem solving
+
+## 👤 Author
+
+**Musawwir Aftab**
+*Data Analyst*
